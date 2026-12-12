@@ -27,3 +27,7 @@ One line, within the 199-character limit.
 The joke folds the star rating into specific 2 a.m. detail — third packet,
 unwashed mug, 9 a.m. assignment — and lands on the noodles' one redeeming
 quality: showing up hot.
+
+## Notes
+
+This entry treats a humble bowl of instant noodles like a five-star tasting menu. The joke lands best when it stays deadpan, so the presentation is kept deliberately simple.
